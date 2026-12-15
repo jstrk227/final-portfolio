@@ -1,3 +1,6 @@
+this was for me sorry
+
+
 linki mega wazne
 
 https://www.w3schools.com/howto/howto_css_modals.asp window.onclick 
