@@ -1,0 +1,464 @@
+
+* {
+  box-sizing: border-box;
+}
+
+/* flexbox */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: #f4ecdf url("Texturelabs_Paper_304XL.jpg") center / cover fixed no-repeat;
+  color: #403c34;
+  font-family: "Reenie Beanie", cursive;
+  line-height: 1.5;
+}
+
+/* makes footer on bottom of patge */
+main {
+  flex: 1;
+}
+
+
+p {
+  font-family: "Nunito", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  color: #3e342b;
+}
+
+/* responsive images border radius */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+/* links */
+a {
+  color: inherit;
+}
+
+
+/* header n footer underline on hover */
+.header,
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 4%;
+  background: #fffaf3;
+}
+
+.logo img {
+  width: 220px;
+}
+
+.name img {
+  width: 150px;
+}
+
+.header ul,
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header a,
+.footer a {
+  text-decoration: none;
+}
+
+.header a:hover,
+.footer a:hover,
+.header .here,
+.footer .here {
+  text-decoration: underline;
+}
+
+/*  menu button only on phone */
+.menu {
+  display: none;
+  border: 0;
+  background: transparent;
+  font: inherit;
+}
+
+.copyright {
+  width: 100%;
+  margin: 8px 0 0;
+  color: #71685d;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* page boxes
+   width + max idth
+   margin auto (centering) */
+.page,
+.wide {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.wide {
+  max-width: 1200px;
+}
+
+.box {
+  margin-bottom: 24px;
+  padding: 24px;
+}
+
+/*about page */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.about + .tape {
+  margin-bottom: 16px;
+}
+
+/* skills img and text*/
+.box.skills {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  aspect-ratio: 881 / 768;
+  background: url("images/skills-paper-background.png") center / contain no-repeat;
+  text-align: center;
+}
+
+.lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.lists ul {
+  padding: 0;
+  list-style-position: inside;
+}
+
+/* project cardss */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.window .cards {
+  grid-template-columns: 1fr 1fr;
+}
+
+.card {
+  padding: 10px;
+  border: 1px solid #cbbba5;
+  background: #fffaf3;
+}
+
+.card a {
+  display: block;
+  text-decoration: none;
+}
+
+.card a:hover h3 {
+  text-decoration: underline;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 8px 0 0;
+  font-size: 20px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/*tape buttons */
+.tape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 56px;
+  margin: 0 auto;
+  border: 0;
+  background: url("images/tape.webp") center / 175% 190% no-repeat;
+  color: #3e342b;
+  font-family: "Reenie Beanie", cursive;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tape:hover,
+.tape.active {
+  transform: translateY(-4px);
+}
+
+.borderbox {
+  margin-bottom: 32px;
+}
+
+/* project gallery */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filters .tape {
+  margin: 0;
+}
+
+.filter.active {
+  text-decoration: underline;
+}
+
+.gallery {
+  column-count: 4;
+  column-gap: 16px;
+}
+
+.gallery .photo,
+.gallery .heading {
+  display: none; /* hidden until the filter adds show */
+}
+
+.gallery .show {
+  display: block;
+}
+
+.gallery a {
+  display: block;
+  margin-bottom: 16px;
+  break-inside: avoid;
+}
+
+.gallery img {
+  width: 100%;
+}
+
+.gallery a:hover img {
+  opacity: 0.8;
+}
+
+.gallery .heading {
+  column-span: all;
+  margin: 32px 0 16px;
+  font-size: 24px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.wide > .tape {
+  margin-top: 80px;
+}
+
+/* modlas */
+/* makes hidden untill clicked */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Pmakes pic and project modals on top */
+.modal.top {
+  z-index: 2;
+}
+
+/* box in middle
+   border */
+.window {
+  width: 90%;
+  max-width: 1200px;
+  margin: 5% auto;
+  padding: 32px;
+  border: 2px solid #8e755f;
+  border-radius: 24px;
+  background-color: #fffaf3;
+}
+
+/* close button */
+.close {
+  float: right;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* big picture in both popups  */
+.big {
+  width: 100%;
+  max-width: 700px;
+  max-height: 70vh;
+  margin: auto;
+  object-fit: contain;
+  clear: both;
+}
+
+/* ;onkls for pdfs */
+#pdfLink {
+  display: none; 
+  margin-top: 16px;
+  text-align: center;
+}
+
+/* homepage frames */
+.home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+}
+
+.frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 320px;
+  background-size: 100% 100%;
+  font-size: 36px;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.frame:hover {
+  transform: scale(1.05);
+}
+
+.illustration.frame {
+  background-image: url("images/category-frames/illustration-frame.png");
+}
+
+.graphic.frame {
+  background-image: url("images/category-frames/graphic-frame.png");
+}
+
+.silver.frame {
+  background-image: url("images/category-frames/silver-frame.png");
+}
+
+.product.frame {
+  background-image: url("images/category-frames/product-frame.png");
+}
+
+/* tablet  */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .home {
+    max-width: 860px;
+    gap: 28px;
+  }
+
+  .frame {
+    height: 250px;
+    font-size: 30px;
+  }
+
+  .frame:hover {
+    transform: scale(1.02);
+  }
+}
+
+/* phone */
+@media (max-width: 700px) {
+  .menu {
+    display: block;
+  }
+
+  .links {
+    display: none;
+    width: 100%;
+  }
+
+  .links.open {
+    display: block;
+  }
+
+  .header .links ul {
+    flex-direction: column;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .home {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+
+  .columns,
+  .lists {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait {
+    height: 320px;
+  }
+
+  .frame {
+    height: 230px;
+  }
+
+  .box,
+  .window {
+    padding: 16px;
+  }
+
+  .box.skills {
+    aspect-ratio: auto;
+    min-height: 0;
+    background: none;
+  }
+
+  .gallery {
+    column-count: 2;
+  }
+}

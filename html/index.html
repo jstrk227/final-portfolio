@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Gabriela Jarosz">
+  <!-- title fonts and stylesheets -->
+  <title>Home | Gabriela Jarosz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- logo and menu -->
+  <header class="header">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Gabriela Jarosz"></a>
+    <button class="menu" type="button" onclick="openMenu()">Menu</button>
+    <nav class="links" id="links">
+      <ul>
+        <li><a href="index.html" class="here">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Project gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- links to open the modla popups things -->
+  <main>
+   
+    <div class="home">
+      <a class="frame illustration" onclick="openModal('illustration')"><span>ILLUSTRATION</span></a>
+      <a class="frame graphic" onclick="openModal('graphic')"><span>GRAPHIC DESIGN</span></a>
+      <a class="frame silver" onclick="openModal('silver')"><span>SILVERSMITHING</span></a>
+      <a class="frame product" onclick="openModal('product')"><span>PRODUCT DESIGN</span></a>
+    </div>
+
+    <!-- projects prewiews popup mocals -->
+    <div class="modal" id="graphic">
+      <div class="window">
+        <span class="close" onclick="closeModal('graphic')">&times;</span>
+        <h2>GRAPHIC DESIGN</h2>
+        <p>intro </p>
+        <ul class="cards">
+          <li class="card">
+            <a  onclick="openProject(this, 'files/graphic-project-1.pdf')">
+              <img src="images/graphic-design/graphic-design-1.png" alt="stamp design logo" width="378" height="299" loading="lazy">
+              <h3>projekt 1</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/graphic-design/graphic-design-2.png" alt="DouroSa redesign" width="736" height="944" loading="lazy">
+              <h3>projekt 2</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a  onclick="openProject(this)">
+              <img src="images/placeholder.svg" alt="placeholder" width="300" height="300" loading="lazy">
+              <h3>tytul 3</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a  onclick="openProject(this)">
+              <img src="images/placeholder.svg" alt=" placeholder" width="300" height="300" loading="lazy">
+              <h3>tytul 4</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+        </ul>
+        <a class="tape" href="projects.html#graphic">PROJECT GALLERY</a>
+      </div>
+    </div>
+
+    <div class="modal" id="illustration">
+      <div class="window">
+        <span class="close" onclick="closeModal('illustration')">&times;</span>
+        <h2>ILLUSTRATION</h2>
+        <p>A collection of character, portrait and animal illustrations made through digital painting, pencil and mixed media.</p>
+        <ul class="cards">
+          <li class="card">
+            <a onclick="showPicture(this)">
+              <img src="images/illustration/illustration-1.png" alt="Portrait illustration" width="300" height="300" loading="lazy">
+              <h3>Crimson Portrait</h3>
+              <p>Digital portrait</p>
+            </a>
+          </li>
+          <li class="card">
+            <a  onclick="showPicture(this)">
+              <img src="images/illustration/illustration-6.png" alt=" Owl at night" width="300" height="300" loading="lazy">
+              <h3>Night Owl</h3>
+              <p>Digital painting</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="showPicture(this)">
+              <img src="images/illustration/illustration-9.png" alt="Painting of two cows" width="300" height="300" loading="lazy">
+              <h3>Cattle Study</h3>
+              <p>Digital illustration</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="showPicture(this)">
+              <img src="images/illustration/illustration-2.png" alt="Blue pigeon illustration" width="300" height="300" loading="lazy">
+              <h3>Blue Pigeon</h3>
+              <p>Digital illustration</p>
+            </a>
+          </li>
+        </ul>
+        <a class="tape" href="projects.html#illustration">PROJECT GALLERY</a>
+      </div>
+    </div>
+
+    <div class="modal" id="product">
+      <div class="window">
+        <span class="close" onclick="closeModal('product')">&times;</span>
+        <h2>PRODUCT DESIGN</h2>
+        <p>intro opis </p>
+        <ul class="cards">
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/product-design/product-design-1.png" alt="swieczka" width="508" height="457" loading="lazy">
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/product-design/product-design-2.png" alt="organizer" width="508" height="457" loading="lazy">
+              <h3>[Project 2 title]</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/product-design/product-design-3.png" alt="wieszak ryba" width="1212" height="737" loading="lazy">
+              <h3>[Project 3 title]</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/product-design/product-design-4.png" alt="kubek" width="748" height="716" loading="lazy">
+              <h3>[Project 4 title]</h3>
+              <p>opis opis</p>
+            </a>
+          </li>
+        </ul>
+        <a class="tape" href="projects.html#product">PROJECT GALLERY</a>
+      </div>
+    </div>
+
+    <div class="modal" id="silver">
+      <div class="window">
+        <span class="close" onclick="closeModal('silver')">&times;</span>
+        <h2>SILVERSMITHING</h2>
+        <p>intro opis </p>
+        <ul class="cards">
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/silversmithing/silversmithing-1.jpg" alt="pierscionek" width="768" height="1024" loading="lazy">
+              <h3>piersionek 1</h3>
+              <p>opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/silversmithing/silversmithing-2.jpg" alt="opis opis" width="768" height="1024" loading="lazy">
+              <h3>piersionek 2</h3>
+              <p>opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/silversmithing/silversmithing-3.jpg" alt="bunny pendant" width="768" height="1024" loading="lazy">
+              <h3>piersionek 3</h3>
+              <p>opis</p>
+            </a>
+          </li>
+          <li class="card">
+            <a onclick="openProject(this)">
+              <img src="images/placeholder.svg" alt="Silversmithing project placeholder" width="300" height="300" loading="lazy">
+              <h3>piersionek 4</h3>
+              <p>opis</p>
+            </a>
+          </li>
+        </ul>
+        <a class="tape" href="projects.html#silver">PROJECT GALLERY</a>
+      </div>
+    </div>
+  <!-- picture modal pop up zoom -->
+  <div class="modal top" id="zoom">
+    <div class="window">
+      <span class="close" onclick="closeModal('zoom')">&times;</span>
+      <img class="big" id="big" src="images/placeholder.svg" alt="placejolder image">
+    </div>
+  </div>
+
+  <!-- project modal pop up thing -->
+  <div class="modal top" id="details">
+    <div class="window">
+      <span class="close" onclick="closeModal('details')">&times;</span>
+      <h2 id="title"></h2>
+       <img class="big" id="detailsImg" src="images/placeholder.svg" alt="">
+      <p id="text"></p>
+     <!-- pdf link -->
+      <a id="pdfLink" href="#" target="_blank">Open the PDF in a new tab</a>
+    </div>
+  </div>
+
+  </main>
+
+  <!-- footer and navbar -->
+  <footer class="footer">
+    <a class="name" href="index.html"><img src="images/logo.png" alt="Gabriela Jarosz"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="here">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Project gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="copyright">&copy; 2026 Gabriela Jarosz. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
