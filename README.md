@@ -1,4 +1,9 @@
-this was for me sorry
+i did use copilot to help me with renaming image files since i had over 30 of them, and left the alternative descriptions in with small corrections since hey were mostly accurate.
+
+
+
+
+this below was for me sorry
 
 
 linki mega wazne
