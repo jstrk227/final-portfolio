@@ -145,13 +145,7 @@ a {
   text-align: center;
 }
 
-.contact-kicker {
-  margin: 0 0 4px;
-  color: #71685d;
-  font-size: 14px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
+
 
 .contact-card h1 {
   margin: 0 0 24px;
@@ -169,7 +163,6 @@ a {
 
 .contact-methods h2 {
   margin: 0 0 4px;
-  font-family: "Reenie Beanie", cursive;
   font-size: 14px;
   text-transform: uppercase;
 }
