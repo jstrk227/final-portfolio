@@ -128,7 +128,7 @@ a {
   margin-bottom: 24px;
   padding: 24px;
 }
-
+/* contact page box thing*/
 .contact-page {
   display: flex;
   align-items: center;
@@ -139,7 +139,7 @@ a {
   width: 100%;
   max-width: 600px;
   padding: 40px;
-  border: 1px solid #cbbba5;
+  border: 0.5px solid #cbbba5;
   background: #fffaf3;
   box-shadow: 10px 10px 0 #e7dccb;
   text-align: center;
@@ -164,7 +164,7 @@ a {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   padding-top: 20px;
-  border-top: 1px solid #cbbba5;
+  border-top: 0.5px solid #cbbba5;
 }
 
 .contact-methods h2 {
