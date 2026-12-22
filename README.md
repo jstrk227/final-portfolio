@@ -1,6 +1,6 @@
 i did use copilot to help me with renaming image files since i had over 30 of them, and left the alternative descriptions in with small corrections since hey were mostly accurate.
 
-
+link to website: https://jstrk227.github.io/final-portfolio/html/
 
 
 this below was for me sorry
