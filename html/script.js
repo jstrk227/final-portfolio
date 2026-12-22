@@ -23,7 +23,7 @@ window.onclick = function (event) {
 
 // show a bigger picture
 function showPicture(link) {
-  var img = link.getElementsByTagName("img")[0];
+  var img = link.tagName === "IMG" ? link : link.getElementsByTagName("img")[0];
   var big = document.getElementById("big");
 
   big.src = img.src;
@@ -37,11 +37,35 @@ function openProject(link, file) {
   var words = link.getElementsByTagName("p")[0];
   var img = link.getElementsByTagName("img")[0];
   var bigPicture = document.getElementById("detailsImg");
+  var projectImages = document.getElementById("projectImages");
+  var detailImages = link.dataset.detailImages
+    ? link.dataset.detailImages.split("|")
+    : link.dataset.detailImage
+      ? [link.dataset.detailImage]
+      : [];
+  var detailAlts = link.dataset.detailAlts
+    ? link.dataset.detailAlts.split("|")
+    : [link.dataset.detailAlt || ""];
   var pdfLink = document.getElementById("pdfLink");
 
-  //the pic, shown bigger
+  projectImages.replaceChildren(bigPicture);
+  projectImages.classList.toggle("single", detailImages.length === 0);
+  projectImages.classList.toggle("compact-rows", Boolean(link.dataset.fullWidthImage));
   bigPicture.src = img.src;
   bigPicture.alt = img.alt;
+  for (var i = 0; i < detailImages.length; i++) {
+    var extraPicture = document.createElement("img");
+    extraPicture.className = "big";
+    if (detailImages[i] === link.dataset.fullWidthImage) {
+      extraPicture.classList.add("full-width");
+    }
+    extraPicture.src = detailImages[i];
+    extraPicture.alt = detailAlts[i] || "";
+    extraPicture.onclick = function () {
+      showPicture(this);
+    };
+    projectImages.appendChild(extraPicture);
+  }
 
   //title and description
   // picture's alt text is used as the title if no headings and ps etc

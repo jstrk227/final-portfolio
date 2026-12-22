@@ -80,6 +80,11 @@ a {
   text-decoration: none;
 }
 
+.header .links a,
+.footer nav a {
+  font-size: 20px;
+}
+
 .header a:hover,
 .footer a:hover,
 .header .here,
@@ -93,13 +98,14 @@ a {
   border: 0;
   background: transparent;
   font: inherit;
+  font-size: 20px;
 }
 
 .copyright {
   width: 100%;
   margin: 8px 0 0;
   color: #71685d;
-  font-size: 13px;
+  font-size: 16px;
   text-align: center;
 }
 
@@ -121,6 +127,57 @@ a {
 .box {
   margin-bottom: 24px;
   padding: 24px;
+}
+
+.contact-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px;
+  border: 1px solid #cbbba5;
+  background: #fffaf3;
+  box-shadow: 10px 10px 0 #e7dccb;
+  text-align: center;
+}
+
+.contact-kicker {
+  margin: 0 0 4px;
+  color: #71685d;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-card h1 {
+  margin: 0 0 24px;
+  font-size: 40px;
+  font-weight: normal;
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #cbbba5;
+}
+
+.contact-methods h2 {
+  margin: 0 0 4px;
+  font-family: "Reenie Beanie", cursive;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.contact-methods a {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 16px;
+  overflow-wrap: anywhere;
 }
 
 /*about page */
@@ -150,6 +207,14 @@ a {
   text-align: center;
 }
 
+.box.skills h1 {
+  font-size: 40px;
+}
+
+.box.skills .lists h2 {
+  font-size: 28px;
+}
+
 .lists {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -159,6 +224,10 @@ a {
 .lists ul {
   padding: 0;
   list-style-position: inside;
+}
+
+.lists li {
+  font-size: 20px;
 }
 
 /* project cardss */
@@ -288,6 +357,7 @@ a {
 
 .wide > .tape {
   margin-top: 80px;
+  font-size: 20px;
 }
 
 /* modlas */
@@ -307,6 +377,10 @@ a {
 /* Pmakes pic and project modals on top */
 .modal.top {
   z-index: 2;
+}
+
+#zoom {
+  z-index: 3;
 }
 
 /* box in middle
@@ -339,10 +413,40 @@ a {
   clear: both;
 }
 
+.project-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.project-images.single {
+  grid-template-columns: 1fr;
+}
+
+.project-images.compact-rows {
+  row-gap: 8px;
+}
+
+.project-images.single .big {
+  max-width: 700px;
+}
+
+.project-images .big {
+  height: 450px;
+  max-width: 100%;
+  max-height: 60vh;
+  cursor: zoom-in;
+}
+
+.project-images .full-width {
+  grid-column: 1 / -1;
+}
+
 /* ;onkls for pdfs */
 #pdfLink {
   display: none; 
   margin-top: 16px;
+  font-size: 20px;
   text-align: center;
 }
 
@@ -452,6 +556,15 @@ a {
     padding: 16px;
   }
 
+  .contact-card {
+    padding: 24px 16px;
+  }
+
+  .contact-methods {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
   .box.skills {
     aspect-ratio: auto;
     min-height: 0;
@@ -460,5 +573,15 @@ a {
 
   .gallery {
     column-count: 2;
+  }
+
+  .project-images {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-images .big {
+    height: 320px;
+    max-height: 45vh;
   }
 }
